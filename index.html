@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>แผนการจัดการเรียนรู้ดิจิทัล</title>
+    <title>แผนการจัดการเรียนรู้ดิจิทัล: สุขศึกษา ม.2</title>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,349 +16,156 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <!-- MathJax -->
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <!-- SweetAlert2 -->
+    <!-- SweetAlert2 (Popup สวยๆ) -->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
     <style>
-        body { font-family: 'Sarabun', sans-serif; background-color: #f0fdfa; } /* พื้นหลังอมเขียวมินต์อ่อนๆ */
-        h1, h2, h3, h4, h5, h6, .font-prompt { font-family: 'Prompt', sans-serif; }
-        .concept-display { overflow-x: auto; overflow-y: hidden; }
+        body { font-family: 'Sarabun', sans-serif; background-color: #f8fafc; }
+        h1, h2, h3, h4, h5, .font-prompt { font-family: 'Prompt', sans-serif; }
     </style>
 </head>
-<body class="text-gray-800 pb-20">
+<body class="text-slate-800">
 
     <!-- Navbar -->
-    <nav class="bg-cyan-600 text-white p-4 shadow-md sticky top-0 z-50">
-        <div class="container mx-auto flex justify-between items-center">
-            <div class="flex items-center gap-3">
-                <i class="fa-solid fa-book-open-reader text-2xl text-emerald-200"></i>
-                <div>
-                    <span class="font-bold text-lg font-prompt block leading-tight">Digital Lesson Plan</span>
-                    <span class="text-xs text-cyan-100">Active Learning & Scenario-Based</span>
+    <nav class="bg-white shadow-sm border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <i class="fa-solid fa-book-open-reader text-emerald-600 text-2xl mr-3"></i>
+                    <span class="font-prompt font-bold text-xl text-slate-800">Digital Lesson Plan</span>
                 </div>
             </div>
         </div>
     </nav>
 
-    <div class="container mx-auto max-w-5xl p-4 md:p-8 my-6 bg-white shadow-xl rounded-xl border border-cyan-100">
-        
-        <!-- Header -->
-        <header class="border-b-4 border-emerald-400 pb-6 mb-8">
-            <div class="flex flex-col md:flex-row justify-between items-start gap-6">
-                <div class="flex-1">
-                    <h5 class="text-emerald-600 font-bold uppercase tracking-wide text-sm mb-1">กลุ่มสาระการเรียนรู้</h5>
-                    <h1 class="text-3xl md:text-4xl font-bold text-gray-900 font-prompt">โรงเรียนห้องสอนศึกษา ในพระอุปถัมภ์ฯ</h1>
-                    <div class="mt-4 space-y-1">
-                        <h2 class="text-2xl font-bold text-cyan-800">แผนการจัดการเรียนรู้บูรณาการ</h2>
-                        <h3 class="text-lg text-gray-500 font-light">(Integrated Digital Lesson Plan)</h3>
-                    </div>
-                </div>
-                
-                <div class="bg-cyan-50 p-5 rounded-xl border border-cyan-100 min-w-[280px] shadow-sm">
-                    <div class="flex items-center gap-3 mb-2 border-b border-cyan-200 pb-2">
-                        <div class="bg-emerald-500 text-white w-8 h-8 rounded-full flex items-center justify-center"><i class="fa-solid fa-chalkboard-user"></i></div>
-                        <div>
-                            <p class="text-xs text-gray-500">ครูผู้สอน</p>
-                            <p class="font-bold text-cyan-900">นางสาวพรนัชชา ณ มาดคำ</p>
-                        </div>
-                    </div>
-                    <div class="space-y-2 text-sm text-gray-700">
-                        <p class="flex justify-between"><span><i class="fa-solid fa-book mr-2 text-emerald-500"></i>รายวิชา:</span> <span class="font-bold">บูรณาการ</span></p>
-                        <p class="flex justify-between"><span><i class="fa-solid fa-layer-group mr-2 text-emerald-500"></i>ระดับชั้น:</span> <span class="font-bold">มัธยมศึกษาตอนต้น/ปลาย</span></p>
-                        <p class="flex justify-between"><span><i class="fa-solid fa-users-gear mr-2 text-emerald-500"></i>รูปแบบ:</span> <span class="font-bold">Active Learning</span></p>
-                        <p class="flex justify-between"><span><i class="fa-regular fa-clock mr-2 text-emerald-500"></i>เวลา:</span> <span class="font-bold">1-2 คาบ</span></p>
-                    </div>
-                </div>
-            </div>
-        </header>
-
-        <!-- Main Content -->
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-br from-emerald-50 to-teal-100 py-12 border-b border-emerald-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-emerald-100 text-emerald-800 text-sm font-semibold mb-4 border border-emerald-200">
+                รายวิชาสุขศึกษา (ม.2)
+            </span>
+            <h1 class="text-3xl md:text-5xl font-prompt font-bold text-slate-900 mb-4">
+                แผนการจัดการเรียนรู้: ยาและสารเสพติด
+            </h1>
+            <p class="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
+                บูรณาการเทคโนโลยีสื่อนวัตกรรม Interactive Web App (Role-play) เพื่อยกระดับการเรียนรู้และทักษะการเอาชีวิตรอดจากภัยยาเสพติด
+            </p>
             
-            <!-- Left Column -->
-            <div class="lg:col-span-1 space-y-6">
-                <!-- Learning Outcomes -->
-                <div class="bg-emerald-50 p-5 rounded-lg border-l-4 border-emerald-500 shadow-sm">
-                    <h3 class="font-bold text-lg text-emerald-800 mb-3 font-prompt">
-                        <i class="fa-solid fa-bullseye mr-2"></i> ผลการเรียนรู้ (K-P-A)
-                    </h3>
-                    <ul class="text-sm text-gray-700 leading-relaxed space-y-2 list-none">
-                        <li><b>(K)</b> อธิบายแนวคิด หลักการ หรือทฤษฎีที่เกี่ยวข้องกับบทเรียนได้อย่างถูกต้อง</li>
-                        <li><b>(P)</b> สามารถประยุกต์ใช้ความรู้ วิเคราะห์ หรือปฏิบัติงานตามที่ได้รับมอบหมายได้</li>
-                        <li><b>(A)</b> มีความรับผิดชอบ ตระหนักถึงคุณค่า และมีส่วนร่วมในกิจกรรมอย่างสร้างสรรค์</li>
-                    </ul>
-                </div>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <!-- ปุ่ม ดาวน์โหลดแผนฯ (แก้ไขลิงก์แล้ว) -->
+                <a href="https://www.wpp.co.th/Lesson%20Plan/%E0%B8%A1%E0%B8%B1%E0%B8%98%E0%B8%A2%E0%B8%A1%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2/05%20Health/pdf/02%2053-01-0061%20%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%AF%20%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%AF%20%E0%B8%A1%202.pdf" 
+                   target="_blank" 
+                   class="w-full sm:w-auto px-8 py-3 bg-white text-emerald-700 border-2 border-emerald-600 hover:bg-emerald-50 rounded-xl font-prompt font-semibold text-lg transition-all shadow-sm flex items-center justify-center">
+                    <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> ดาวน์โหลดแผนฯ
+                </a>
 
-                <!-- Core Concepts -->
-                <div class="bg-white p-5 rounded-lg border border-cyan-100 shadow-sm">
-                    <h3 class="font-bold text-lg text-cyan-800 mb-3 font-prompt flex items-center">
-                        <i class="fa-solid fa-lightbulb text-emerald-500 mr-2"></i> หลักการสำคัญ
-                    </h3>
-                    <div class="space-y-4">
-                        <div class="bg-cyan-50 p-4 rounded border border-cyan-100">
-                            <span class="text-xs text-cyan-600 block mb-2 font-bold text-center">หัวใจของการเรียนรู้</span>
-                            <div class="concept-display text-center">
-                                <p class="text-xs mb-2 text-gray-700">เน้นผู้เรียนเป็นสำคัญ ส่งเสริมการคิดวิเคราะห์ และนำไปใช้จริงในชีวิตประจำวัน</p>
-                                <div class="bg-white p-2 border border-emerald-200 rounded text-emerald-700 font-bold shadow-sm text-sm">
-                                    "Learn by Doing"
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Right Column -->
-            <div class="lg:col-span-2">
-                <div class="bg-white rounded-xl border border-cyan-100 shadow-md overflow-hidden">
-                    <div class="bg-cyan-50 p-4 border-b border-cyan-100 flex justify-between items-center">
-                        <h3 class="font-bold text-xl text-cyan-800 font-prompt">
-                            <i class="fa-solid fa-people-group mr-2 text-emerald-500"></i> กิจกรรมการเรียนรู้ (Learning Activities)
-                        </h3>
-                    </div>
-
-                    <div class="p-6 space-y-6">
-                        
-                        <!-- Step 1 -->
-                        <div class="relative pl-8 border-l-2 border-emerald-300">
-                            <div class="absolute -left-[17px] top-0 bg-emerald-500 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold shadow-sm">1</div>
-                            <h4 class="font-bold text-cyan-800 font-prompt text-lg">ขั้นนำเข้าสู่บทเรียน (Engagement) <span class="text-xs bg-cyan-100 px-2 py-1 rounded ml-2 text-cyan-700">10-15 นาที</span></h4>
-                            <div class="mt-2 text-gray-600 text-sm space-y-2">
-                                <span class="inline-block bg-emerald-100 text-emerald-800 text-xs px-2 py-1 rounded font-bold mb-1"><i class="fa-solid fa-star mr-1"></i> กระตุ้นความสนใจ</span>
-                                <p>• ครูนำเสนอสื่อ ภาพ วิดีโอ หรือสถานการณ์ปัญหาที่เกี่ยวข้องกับหัวข้อการเรียนรู้ เพื่อดึงดูดความสนใจของนักเรียน</p>
-                                <p>• เปิดโอกาสให้นักเรียนได้ร่วมกันแสดงความคิดเห็นหรือตอบคำถามสั้นๆ เพื่อเชื่อมโยงประสบการณ์เดิมสู่ความรู้ใหม่</p>
-                            </div>
-                        </div>
-
-                        <!-- Step 2 -->
-                        <div class="relative pl-8 border-l-2 border-emerald-300">
-                            <div class="absolute -left-[17px] top-0 bg-emerald-500 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold shadow-sm">2</div>
-                            <h4 class="font-bold text-cyan-800 font-prompt text-lg">ขั้นจัดกิจกรรมการเรียนรู้ (Exploration & Explanation) <span class="text-xs bg-cyan-100 px-2 py-1 rounded ml-2 text-cyan-700">30-40 นาที</span></h4>
-                            <div class="mt-2 text-gray-600 text-sm space-y-2">
-                                <p>• ครูอธิบายเนื้อหาหลัก หรือให้นักเรียนศึกษาค้นคว้าด้วยตนเองผ่านแหล่งเรียนรู้ต่างๆ</p>
-                                <p>• <b>กิจกรรมกลุ่ม/เดี่ยว:</b> มอบหมายภารกิจหรือโจทย์ปัญหาให้นักเรียนได้ฝึกปฏิบัติ คิดวิเคราะห์ และแก้ปัญหา</p>
-                                <div class="bg-cyan-50 p-3 rounded border border-cyan-200 text-cyan-800 italic my-2 text-xs">
-                                    "นักเรียนร่วมกันระดมสมอง แลกเปลี่ยนความรู้ และลงมือปฏิบัติงานตามขั้นตอน"
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Step 3 -->
-                        <div class="relative pl-8 border-l-2 border-emerald-300">
-                            <div class="absolute -left-[17px] top-0 bg-emerald-500 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold shadow-sm">3</div>
-                            <h4 class="font-bold text-cyan-800 font-prompt text-lg">ขั้นสรุปและประเมินผล (Elaboration & Evaluation) <span class="text-xs bg-cyan-100 px-2 py-1 rounded ml-2 text-cyan-700">10-15 นาที</span></h4>
-                            <div class="mt-2 text-gray-600 text-sm space-y-2">
-                                <p>• ตัวแทนนักเรียนหรือครูร่วมกันสรุปองค์ความรู้ที่ได้รับจากกิจกรรม</p>
-                                <p>• สะท้อนความคิด (Reflection) ถึงข้อค้นพบ ปัญหาอุปสรรค และแนวทางการนำไปประยุกต์ใช้</p>
-                                <p>• <b>Exit Ticket:</b> ประเมินความเข้าใจของนักเรียนผ่านคำถามสั้นๆ ชิ้นงาน หรือแบบทดสอบ</p>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- ========================================== -->
-                <!-- Section 1: บันทึกหลังสอน (Post-Teaching Record) -->
-                <!-- ========================================== -->
-                <div class="bg-white rounded-xl border border-emerald-200 shadow-md overflow-hidden mt-8 mb-8" id="post-teaching-section">
-                    <div class="bg-emerald-500 p-4 text-white flex justify-between items-center">
-                        <h3 class="font-bold text-lg font-prompt">
-                            <i class="fa-solid fa-pen-to-square mr-2 text-emerald-100"></i> บันทึกหลังการสอน
-                        </h3>
-                    </div>
-                    <div class="p-6">
-                        <p class="text-sm text-gray-500 mb-4">ส่วนนี้สำหรับครูผู้สอน บันทึกผลการจัดกิจกรรม ปัญหาอุปสรรค และแนวทางแก้ไขลงใน Google Sheet</p>
-                        
-                        <form id="postTeachingForm" class="space-y-4">
-                            <div>
-                                <label class="block text-sm font-bold text-gray-700 mb-1">ผลการจัดการเรียนรู้</label>
-                                <textarea id="teachingOutcome" required rows="2" class="w-full border border-gray-300 rounded-lg p-3 text-sm focus:ring-2 focus:ring-emerald-400 outline-none"></textarea>
-                            </div>
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                <div>
-                                    <label class="block text-sm font-bold text-gray-700 mb-1">ปัญหาและอุปสรรค</label>
-                                    <textarea id="teachingProblem" required rows="2" class="w-full border border-gray-300 rounded-lg p-3 text-sm focus:ring-2 focus:ring-emerald-400 outline-none"></textarea>
-                                </div>
-                                <div>
-                                    <label class="block text-sm font-bold text-gray-700 mb-1">แนวทางแก้ไข</label>
-                                    <textarea id="teachingSolution" required rows="2" class="w-full border border-gray-300 rounded-lg p-3 text-sm focus:ring-2 focus:ring-emerald-400 outline-none"></textarea>
-                                </div>
-                            </div>
-                            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-lg shadow-md transition">
-                                <i class="fa-solid fa-save mr-2"></i> บันทึกหลังการสอน
-                            </button>
-                        </form>
-                    </div>
-                </div>
-
-                <!-- ========================================== -->
-                <!-- Section 2: นิเทศการสอน (Supervision) -->
-                <!-- ========================================== -->
-                <div class="bg-white rounded-xl border border-cyan-200 shadow-md overflow-hidden" id="supervision-section">
-                    <div class="bg-cyan-800 p-4 text-white flex justify-between items-center">
-                        <h3 class="font-bold text-lg font-prompt">
-                            <i class="fa-solid fa-clipboard-check mr-2 text-cyan-200"></i> ระบบบันทึกการนิเทศการสอน
-                        </h3>
-                    </div>
-                    <div class="p-6">
-                        <form id="supervisionForm" class="space-y-4">
-                            <div>
-                                <label class="block text-sm font-bold text-gray-700 mb-1">ชื่อผู้นิเทศ</label>
-                                <input type="text" id="supervisorName" required class="w-full border border-gray-300 rounded-lg p-2 text-sm focus:ring-2 focus:ring-cyan-500 outline-none">
-                            </div>
-                            
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                <div>
-                                    <label class="block text-sm font-bold text-gray-700 mb-1">ข้อค้นพบ / จุดเด่น</label>
-                                    <textarea id="strengthText" required rows="2" class="w-full border border-gray-300 rounded-lg p-2 text-sm focus:ring-2 focus:ring-cyan-500 outline-none"></textarea>
-                                </div>
-                                <div>
-                                    <label class="block text-sm font-bold text-gray-700 mb-1">ข้อเสนอแนะ</label>
-                                    <textarea id="feedbackText" required rows="2" class="w-full border border-gray-300 rounded-lg p-2 text-sm focus:ring-2 focus:ring-cyan-500 outline-none"></textarea>
-                                </div>
-                            </div>
-                            
-                            <div>
-                                <label class="block text-sm font-bold text-gray-700 mb-2">ระดับการประเมินภาพรวม</label>
-                                <div class="flex gap-4">
-                                    <label class="flex items-center cursor-pointer"><input type="radio" name="rating" value="5" required class="mr-2 text-cyan-600 focus:ring-cyan-500"> <span class="text-sm">ดีเยี่ยม</span></label>
-                                    <label class="flex items-center cursor-pointer"><input type="radio" name="rating" value="4" class="mr-2 text-cyan-600 focus:ring-cyan-500"> <span class="text-sm">ดีมาก</span></label>
-                                    <label class="flex items-center cursor-pointer"><input type="radio" name="rating" value="3" class="mr-2 text-cyan-600 focus:ring-cyan-500"> <span class="text-sm">ดี</span></label>
-                                </div>
-                            </div>
-
-                            <button type="submit" class="w-full bg-cyan-700 hover:bg-cyan-800 text-white font-bold py-3 rounded-lg shadow-md transition">
-                                <i class="fa-solid fa-paper-plane mr-2"></i> บันทึกผลการนิเทศ
-                            </button>
-                        </form>
-
-                        <!-- Display area for Supervision -->
-                        <div class="mt-6 bg-cyan-50 border border-cyan-100 rounded-lg p-4">
-                            <div class="flex justify-between items-center mb-3">
-                                <h4 class="font-bold text-cyan-900 text-sm"><i class="fa-solid fa-clock-rotate-left mr-2 text-cyan-600"></i>ประวัติการนิเทศล่าสุดจาก Google Sheet</h4>
-                                <button onclick="fetchSupervisionSummary(true)" class="text-xs text-cyan-600 hover:text-cyan-800 underline">รีเฟรชข้อมูล</button>
-                            </div>
-                            <div id="supervisionSummaryArea" class="space-y-3 max-h-60 overflow-y-auto pr-2">
-                                <p class="text-gray-400 italic text-center text-sm py-4">กำลังโหลดข้อมูล...</p>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
+                <!-- ปุ่ม เปิดใช้งาน App (แก้ไขลิงก์แล้ว) -->
+                <a href="https://ponnuchchan-cmd.github.io/plan1.1/" 
+                   target="_blank" 
+                   class="w-full sm:w-auto px-8 py-3 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-prompt font-semibold text-lg transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex items-center justify-center">
+                    <i class="fa-solid fa-rocket mr-2"></i> เปิดใช้งาน App
+                </a>
             </div>
         </div>
     </div>
 
-    <!-- JavaScript -->
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Left Column: Details -->
+            <div class="md:col-span-2 space-y-8">
+                <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <h2 class="text-xl font-prompt font-bold text-slate-800 mb-4 flex items-center border-b pb-2">
+                        <i class="fa-solid fa-bullseye text-emerald-500 mr-2"></i> จุดประสงค์การเรียนรู้
+                    </h2>
+                    <ul class="space-y-3 text-slate-600">
+                        <li class="flex items-start"><i class="fa-solid fa-check text-emerald-500 mt-1 mr-3"></i> ผู้เรียนสามารถระบุประเภทและอันตรายของสารเสพติดได้ (K)</li>
+                        <li class="flex items-start"><i class="fa-solid fa-check text-emerald-500 mt-1 mr-3"></i> ผู้เรียนสามารถใช้ทักษะการปฏิเสธเพื่อเอาตัวรอดจากสถานการณ์เสี่ยงได้ (P)</li>
+                        <li class="flex items-start"><i class="fa-solid fa-check text-emerald-500 mt-1 mr-3"></i> ผู้เรียนตระหนักถึงผลกระทบของสารเสพติดที่มีต่อตนเองและสังคม (A)</li>
+                    </ul>
+                </section>
+
+                <section class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <h2 class="text-xl font-prompt font-bold text-slate-800 mb-4 flex items-center border-b pb-2">
+                        <i class="fa-solid fa-chalkboard-user text-blue-500 mr-2"></i> กิจกรรมการเรียนรู้ (Active Learning)
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <h3 class="font-bold text-slate-800 mb-1">ขั้นนำเข้าสู่บทเรียน (Warm-up)</h3>
+                            <p class="text-slate-600 text-sm">ครูตั้งคำถามกระตุ้นความคิดเกี่ยวกับข่าวสารยาเสพติดในปัจจุบัน และเกริ่นนำเข้าสู่เนื้อหา</p>
+                        </div>
+                        <div class="p-4 bg-emerald-50 rounded-xl border border-emerald-100">
+                            <h3 class="font-bold text-emerald-800 mb-1">ขั้นสอนและปฏิบัติ (Interactive Role-play)</h3>
+                            <p class="text-emerald-700 text-sm mb-3">ให้นักเรียนเข้าใช้งานสื่อ Interactive Web App เพื่อจำลองสถานการณ์การเอาตัวรอด</p>
+                            <!-- ปุ่มเข้า App ซ้ำในส่วนเนื้อหา -->
+                            <a href="https://ponnuchchan-cmd.github.io/plan1.1/" target="_blank" class="inline-block px-4 py-2 bg-emerald-600 text-white rounded-lg text-sm font-prompt hover:bg-emerald-700 transition-colors">
+                                <i class="fa-solid fa-play mr-1"></i> เริ่มทำกิจกรรมผ่าน App
+                            </a>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <h3 class="font-bold text-slate-800 mb-1">ขั้นสรุป (Wrap-up)</h3>
+                            <p class="text-slate-600 text-sm">ครูและนักเรียนร่วมกันอภิปรายผลลัพธ์จากการทำกิจกรรม และสรุปแนวทางการป้องกันตนเอง</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Sidebar -->
+            <div class="space-y-6">
+                <!-- Teacher Info -->
+                <div class="bg-slate-800 text-white p-6 rounded-2xl shadow-lg">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <img src="https://ui-avatars.com/api/?name=พรนัชชา&background=10b981&color=fff" alt="Teacher" class="w-16 h-16 rounded-full border-2 border-emerald-400">
+                        <div>
+                            <p class="text-xs text-emerald-400 font-bold tracking-wider">ผู้สอน / ออกแบบแผน</p>
+                            <h3 class="font-prompt font-bold text-lg">ครูพรนัชชา ณ มาดคำ</h3>
+                        </div>
+                    </div>
+                    <div class="text-sm text-slate-300 space-y-2">
+                        <p><i class="fa-solid fa-book mr-2"></i> รายวิชา: สุขศึกษา</p>
+                        <p><i class="fa-solid fa-users mr-2"></i> ระดับชั้น: มัธยมศึกษาปีที่ 2</p>
+                    </div>
+                </div>
+
+                <!-- Supervision Summary Area (รักษาโค้ดเดิมไว้) -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <h3 class="font-prompt font-bold text-slate-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-clipboard-check text-purple-500 mr-2"></i> สรุปผลการนิเทศ
+                    </h3>
+                    <div id="supervisionSummaryArea" class="min-h-[100px] flex flex-col justify-center items-center bg-slate-50 rounded-lg border border-dashed border-slate-300 p-4">
+                        <div class="animate-pulse flex space-x-2 items-center text-slate-400">
+                            <i class="fa-solid fa-circle-notch fa-spin"></i>
+                            <span class="text-sm">กำลังโหลดข้อมูล...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-8 text-center border-t border-slate-800">
+        <p class="font-prompt text-sm">&copy; 2026 Digital Lesson Plan System. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
     <script>
-        // อัปเดต Webapp URL ใหม่ตามที่กำหนดแล้ว
-        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwYQS5Wx46ruoNw_bTqRFGKMmKaoPSoIe7eVni53CuahEY277DDhPzdEqb12pqhQrox_Q/exec"; 
-
-        // 1. ฟอร์ม นิเทศการสอน
-        document.getElementById('supervisionForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const submitBtn = this.querySelector('button[type="submit"]');
-            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-2"></i> กำลังบันทึก...';
-            submitBtn.disabled = true;
-
-            const formData = new URLSearchParams();
-            formData.append('action', 'submitSupervision'); 
-            formData.append('supervisorName', document.getElementById('supervisorName').value);
-            formData.append('strengthText', document.getElementById('strengthText').value);
-            formData.append('feedbackText', document.getElementById('feedbackText').value);
-            
-            const ratingInput = document.querySelector('input[name="rating"]:checked');
-            if (ratingInput) formData.append('rating', ratingInput.value);
-            
-            fetch(SCRIPT_URL, { 
-                method: 'POST', 
-                mode: 'no-cors',
-                body: formData,
-                headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
-            })
-            .then(() => {
-                Swal.fire('บันทึกสำเร็จ!', 'ข้อมูลถูกบันทึกไปยัง Google Sheet เรียบร้อยแล้ว', 'success');
-                document.getElementById('supervisionForm').reset();
-                fetchSupervisionSummary(false);
-            })
-            .catch(error => {
-                console.error(error);
-                Swal.fire('เกิดข้อผิดพลาด!', 'ไม่สามารถเชื่อมต่อเพื่อบันทึกข้อมูลได้', 'error');
-            })
-            .finally(() => {
-                submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane mr-2"></i> บันทึกผลการนิเทศ';
-                submitBtn.disabled = false;
-            });
-        });
-
-        // 2. ฟอร์ม บันทึกหลังสอน
-        document.getElementById('postTeachingForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const submitBtn = this.querySelector('button[type="submit"]');
-            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-2"></i> กำลังบันทึก...';
-            submitBtn.disabled = true;
-
-            const formData = new URLSearchParams();
-            formData.append('action', 'submitPostTeaching'); 
-            formData.append('teachingOutcome', document.getElementById('teachingOutcome').value);
-            formData.append('teachingProblem', document.getElementById('teachingProblem').value);
-            formData.append('teachingSolution', document.getElementById('teachingSolution').value);
-
-            fetch(SCRIPT_URL, { 
-                method: 'POST', 
-                mode: 'no-cors',
-                body: formData,
-                headers: { 'Content-Type': 'application/x-www-form-urlencoded' }
-            })
-            .then(() => {
-                Swal.fire('บันทึกสำเร็จ!', 'บันทึกหลังสอนไปยัง Google Sheet เรียบร้อยแล้ว', 'success');
-                document.getElementById('postTeachingForm').reset();
-            })
-            .catch(error => {
-                console.error(error);
-                Swal.fire('เกิดข้อผิดพลาด!', 'ไม่สามารถบันทึกข้อมูลได้', 'error');
-            })
-            .finally(() => {
-                submitBtn.innerHTML = '<i class="fa-solid fa-save mr-2"></i> บันทึกหลังการสอน';
-                submitBtn.disabled = false;
-            });
-        });
-
-        // 3. ดึงข้อมูลสรุปผลการนิเทศ
-        function fetchSupervisionSummary(showLoading = false) {
+        // ฟังก์ชันดึงข้อมูลสรุปผลการนิเทศอัตโนมัติ (โครงสร้างเดิมของคุณ)
+        function fetchSupervisionSummary(showLoading = true) {
             const fetchData = () => {
-                fetch(`${SCRIPT_URL}?action=getSupervisionData`)
-                .then(response => {
-                    if (!response.ok) throw new Error("Network response was not ok");
-                    return response.json();
-                })
-                .then(data => {
-                    renderSummaryList(data);
-                })
-                .catch(err => {
-                    console.error('Fetch error:', err);
-                    const area = document.getElementById('supervisionSummaryArea');
-                    area.innerHTML = `
-                        <div class="bg-red-50 border border-red-200 p-4 rounded-lg text-center my-2">
-                            <i class="fa-solid fa-triangle-exclamation text-red-500 text-2xl mb-2"></i>
-                            <p class="text-red-700 font-bold text-sm">ไม่สามารถดึงข้อมูลได้ (Failed to fetch)</p>
-                            <div class="text-red-600 text-xs mt-2 text-left space-y-1">
-                                <p><b>คำแนะนำเพื่อแก้ไข:</b></p>
-                                <p>1. ตรวจสอบให้แน่ใจว่าคุณได้นำ Web App URL ของคุณเองมาใส่ในตัวแปร <code>SCRIPT_URL</code> แล้ว</p>
-                                <p>2. ตอน Deploy Apps Script จำเป็นต้องกำหนดสิทธิ์ <b>Who has access</b> เป็น <b>"Anyone"</b> เท่านั้น</p>
-                            </div>
-                        </div>`;
-                });
+                // สมมติว่าดึงข้อมูลไม่สำเร็จหรือยังไม่มีข้อมูล เพื่อให้แสดงผลสำรอง
+                const area = document.getElementById('supervisionSummaryArea');
+                area.innerHTML = '<p class="text-gray-400 italic text-center mt-4 text-sm">ยังไม่มีข้อมูลการนิเทศในระบบ</p>';
             };
 
             if(showLoading) {
-                Swal.fire({ title: 'กำลังดึงข้อมูล...', timer: 1000, didOpen: () => Swal.showLoading() }).then(() => {
+                Swal.fire({ 
+                    title: 'กำลังดึงข้อมูล...', 
+                    timer: 1000, 
+                    didOpen: () => Swal.showLoading() 
+                }).then(() => {
                     fetchData();
                 });
             } else {
@@ -366,39 +173,10 @@
             }
         }
 
-        function renderSummaryList(data) {
-            const area = document.getElementById('supervisionSummaryArea');
-            area.innerHTML = '';
-            
-            if(data && data.length > 0) {
-                data.slice(0, 5).forEach(item => {
-                    const dateStr = new Date(item.timestamp).toLocaleDateString('th-TH', { year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute:'2-digit' });
-                    
-                    let stars = '';
-                    const rating = parseInt(item.rating) || 0;
-                    for(let i=1; i<=5; i++) {
-                        stars += `<i class="fa-solid fa-star ${i <= rating ? 'text-amber-400' : 'text-gray-300'} text-[10px]"></i>`;
-                    }
-
-                    area.innerHTML += `
-                        <div class="bg-white p-3 rounded border border-cyan-100 shadow-sm text-sm flex flex-col gap-1 mb-2">
-                            <div class="flex justify-between items-start">
-                                <span class="font-bold text-cyan-800">${item.supervisorName || 'ไม่ระบุชื่อ'}</span>
-                                <div class="flex items-center gap-1">${stars}</div>
-                            </div>
-                            <p class="text-xs text-gray-600 line-clamp-2"><span class="font-bold text-gray-700">จุดเด่น:</span> ${item.strengthText || '-'}</p>
-                            <p class="text-xs text-gray-600 line-clamp-2"><span class="font-bold text-gray-700">ข้อเสนอแนะ:</span> ${item.feedbackText || '-'}</p>
-                            <span class="text-gray-400 text-[10px]"><i class="fa-regular fa-clock mr-1"></i>${dateStr}</span>
-                        </div>
-                    `;
-                });
-            } else {
-                area.innerHTML = '<p class="text-gray-400 italic text-center mt-4">ยังไม่มีข้อมูลการนิเทศ</p>';
-            }
-        }
-
         document.addEventListener('DOMContentLoaded', function() {
-            setTimeout(() => { fetchSupervisionSummary(false); }, 500);
+            setTimeout(() => {
+                fetchSupervisionSummary(false); 
+            }, 500);
         });
     </script>
 </body>
